@@ -438,10 +438,10 @@ void testDel()
 void testPut()
 {
     cout << "put start" << endl;
-    int times = 20000;
+    int times = 20000000;
     for (int i = 0; i < times; ++i)
     {
-        std::cout << i << std::endl;
+        if(i % 10000 == 0) std::cout << i << std::endl;
         int x = rand() % 505550;
         int y = rand() % 50050;
         bt.Put(x, y);
